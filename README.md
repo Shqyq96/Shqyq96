@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi 👋 I'm Shaghayegh
 
-<!--
-**Shqyq96/Shqyq96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer from Iran 🇮🇷
 
-Here are some ideas to get you started:
+## 👩‍💻 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C#
+- .NET
+- ASP.NET Core
+- SQL Server
+- Angular
+- Python
+- Power BI
+
+## 📚 Currently Learning
+
+- Docker
+
+## 🎯 Interests
+
+- Backend Development
+- REST API
+- Database Design
+- Business Intelligence
